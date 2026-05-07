@@ -26,7 +26,7 @@
         --text-muted: #8a9bb5;
         --border: rgba(0, 85, 162, 0.3);
         --gold-border: rgba(229, 168, 35, 0.35);
-        --radius: 4px;
+        --radius: 0.25rem;
       }
 
       html,
@@ -36,7 +36,7 @@
         background: var(--bg);
         color: var(--text);
         font-family: Georgia, "Times New Roman", serif;
-        font-size: 16px;
+        font-size: 1.5rem;
       }
 
       /* full-bleed dot grid */
@@ -78,7 +78,7 @@
         will-change: transform, opacity;
       }
       .slide::-webkit-scrollbar {
-        width: 3px;
+        width: 0.1875rem;
       }
       .slide::-webkit-scrollbar-thumb {
         background: rgba(0, 85, 162, 0.3);
@@ -92,9 +92,9 @@
 
       /* inner content wrapper — max-width centred, full-bleed bg stays */
       .slide-inner {
-        max-width: 1200px;
+        max-width: 75rem;
         margin: 0 auto;
-        padding: 44px 64px 60px;
+        padding: 2.75rem 4rem 3.75rem;
         min-height: 100%;
         animation: fadeUp 0.45s ease both;
       }
@@ -102,7 +102,7 @@
       @keyframes fadeUp {
         from {
           opacity: 0;
-          transform: translateY(18px);
+          transform: translateY(1.125rem);
         }
         to {
           opacity: 1;
@@ -135,8 +135,8 @@
         position: fixed;
         top: 50%;
         transform: translateY(-50%);
-        width: 44px;
-        height: 80px;
+        width: 2.75rem;
+        height: 5rem;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -145,7 +145,7 @@
         border: 0.5px solid var(--gold-border);
         background: rgba(8, 13, 24, 0.85);
         color: var(--gold);
-        font-size: 24px;
+        font-size: 1.5rem;
         line-height: 1;
         transition:
           background 0.2s,
@@ -163,12 +163,12 @@
       }
       #btn-prev {
         left: 0;
-        border-radius: 0 4px 4px 0;
+        border-radius: 0 0.25rem 0.25rem 0;
         border-left: none;
       }
       #btn-next {
         right: 0;
-        border-radius: 4px 0 0 4px;
+        border-radius: 0.25rem 0 0 0.25rem;
         border-right: none;
       }
 
@@ -177,7 +177,7 @@
         position: fixed;
         bottom: 0;
         left: 0;
-        height: 2px;
+        height: 0.125rem;
         background: linear-gradient(
           90deg,
           var(--blue),
@@ -191,10 +191,10 @@
       /* ── SLIDE COUNTER ────────────────────────────────── */
       #slide-num {
         position: fixed;
-        bottom: 14px;
-        right: 60px;
+        bottom: 0.875rem;
+        right: 3.75rem;
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         color: var(--dark-gray);
         letter-spacing: 0.1em;
         z-index: 200;
@@ -202,10 +202,10 @@
 
       #key-hint {
         position: fixed;
-        bottom: 14px;
-        left: 60px;
+        bottom: 0.875rem;
+        left: 3.75rem;
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         color: var(--dark-gray);
         letter-spacing: 0.08em;
         z-index: 200;
@@ -214,17 +214,17 @@
       /* ── DOT NAV ──────────────────────────────────────── */
       #dots {
         position: fixed;
-        bottom: 18px;
+        bottom: 1.125rem;
         left: 50%;
         transform: translateX(-50%);
         display: flex;
-        gap: 6px;
+        gap: 0.375rem;
         z-index: 200;
       }
       .dot {
-        height: 6px;
-        width: 6px;
-        border-radius: 3px;
+        height: 0.375rem;
+        width: 0.375rem;
+        border-radius: 0.1875rem;
         background: var(--dark-gray);
         cursor: pointer;
         border: none;
@@ -234,7 +234,7 @@
           background 0.25s ease;
       }
       .dot.active {
-        width: 20px;
+        width: 1.25rem;
         background: var(--gold);
       }
 
@@ -243,39 +243,39 @@
         display: flex;
         align-items: flex-start;
         justify-content: space-between;
-        margin-bottom: 24px;
+        margin-bottom: 1.5rem;
       }
       .slide-header-left {
         flex: 1;
       }
       .slide-tag {
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: var(--gray);
-        margin-bottom: 10px;
+        margin-bottom: 0.625rem;
       }
       .slide-tag.gold {
         color: var(--gold);
       }
       .slide-title {
-        font-size: 28px;
+        font-size: 1.75rem;
         font-weight: 400;
         color: #fff;
         line-height: 1.25;
-        margin-bottom: 10px;
+        margin-bottom: 0.625rem;
       }
       .title-rule {
-        width: 36px;
-        height: 2px;
+        width: 2.25rem;
+        height: 0.125rem;
         background: var(--blue);
       }
       .title-rule.gold {
         background: var(--gold);
       }
       .sjsu-logo {
-        height: 28px;
+        height: 1.75rem;
         opacity: 0.7;
       }
 
@@ -298,64 +298,64 @@
 
       .mono-label {
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: var(--gray);
-        margin-bottom: 12px;
+        margin-bottom: 0.75rem;
       }
       .mono-label.gold {
         color: var(--gold);
       }
 
       .gold-rule {
-        width: 40px;
-        height: 2px;
+        width: 2.5rem;
+        height: 0.125rem;
         background: var(--gold);
-        margin: 14px 0;
+        margin: 0.875rem 0;
       }
 
       /* cards */
       .blue-card {
         background: var(--bg-card);
         border-left: 3px solid var(--blue);
-        padding: 10px 14px;
-        border-radius: 0 4px 4px 0;
-        margin-bottom: 8px;
+        padding: 0.625rem 0.875rem;
+        border-radius: 0 0.25rem 0.25rem 0;
+        margin-bottom: 0.5rem;
       }
       .gold-card {
         background: var(--bg-card);
         border-left: 3px solid var(--gold);
-        padding: 10px 14px;
-        border-radius: 0 4px 4px 0;
-        margin-bottom: 8px;
+        padding: 0.625rem 0.875rem;
+        border-radius: 0 0.25rem 0.25rem 0;
+        margin-bottom: 0.5rem;
       }
       .plain-card {
         background: var(--bg-card);
         border: 0.5px solid var(--border);
         border-radius: var(--radius);
-        padding: 12px 14px;
-        margin-bottom: 8px;
+        padding: 0.75rem 0.875rem;
+        margin-bottom: 0.5rem;
       }
       .gold-info {
         background: rgba(229, 168, 35, 0.07);
         border: 0.5px solid var(--gold-border);
         border-radius: var(--radius);
-        padding: 12px 16px;
+        padding: 0.75rem 1rem;
       }
       .blue-info {
         background: rgba(0, 85, 162, 0.1);
         border: 0.5px solid var(--border);
         border-radius: var(--radius);
-        padding: 12px 16px;
+        padding: 0.75rem 1rem;
       }
 
       /* stat cards */
       .stat-card {
         background: var(--bg-card);
         border-top: 2px solid var(--blue);
-        padding: 14px 10px;
-        border-radius: 0 0 4px 4px;
+        padding: 0.875rem 0.625rem;
+        border-radius: 0 0 0.25rem 0.25rem;
         text-align: center;
       }
       .stat-card.gold-top {
@@ -363,29 +363,29 @@
       }
       .stat-value {
         font-family: "Courier New", monospace;
-        font-size: 22px;
+        font-size: 1.375rem;
         font-weight: 700;
         color: var(--gold);
         line-height: 1;
       }
       .stat-label {
-        font-size: 13px;
+        font-size: 0.8125rem;
         color: var(--gray);
-        margin-top: 4px;
+        margin-top: 0.25rem;
         font-family: "Courier New", monospace;
       }
 
       /* code block */
       .code-block {
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         background: rgba(0, 85, 162, 0.08);
         border: 0.5px solid var(--border);
         border-radius: var(--radius);
-        padding: 12px 16px;
+        padding: 0.75rem 1rem;
         line-height: 1.85;
         color: #a8c8f0;
-        margin-bottom: 10px;
+        margin-bottom: 0.625rem;
       }
       .code-kw {
         color: var(--gold);
@@ -406,28 +406,28 @@
         color: #f07070;
       }
       .code-ind {
-        padding-left: 18px;
+        padding-left: 1.125rem;
         display: block;
       }
 
       /* pill tag */
       .tag {
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         color: var(--gold);
         border: 0.5px solid var(--gold);
-        padding: 4px 10px;
-        border-radius: 3px;
+        padding: 0.25rem 0.625rem;
+        border-radius: 0.1875rem;
         display: inline-block;
       }
 
       /* bullet */
       .bullet {
         display: flex;
-        gap: 10px;
+        gap: 0.625rem;
         align-items: flex-start;
-        margin-bottom: 8px;
-        font-size: 15px;
+        margin-bottom: 0.5rem;
+        font-size: 0.9375rem;
         line-height: 1.55;
         color: var(--light-gray);
       }
@@ -436,7 +436,7 @@
         color: var(--gold);
         font-family: "Courier New", monospace;
         flex-shrink: 0;
-        margin-top: 1px;
+        margin-top: 0.0625rem;
       }
       .bullet.blue::before {
         color: var(--blue);
@@ -449,50 +449,50 @@
       .grid-2 {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 20px;
+        gap: 1.25rem;
       }
       .grid-3 {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
+        gap: 0.625rem;
       }
       .grid-4 {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        gap: 10px;
+        gap: 0.625rem;
       }
       .gap-8 {
-        gap: 8px;
+        gap: 0.5rem;
       }
       .gap-12 {
-        gap: 12px;
+        gap: 0.75rem;
       }
       .gap-16 {
-        gap: 16px;
+        gap: 1rem;
       }
       .mb-8 {
-        margin-bottom: 8px;
+        margin-bottom: 0.5rem;
       }
       .mb-12 {
-        margin-bottom: 12px;
+        margin-bottom: 0.75rem;
       }
       .mb-16 {
-        margin-bottom: 16px;
+        margin-bottom: 1rem;
       }
       .mb-20 {
-        margin-bottom: 20px;
+        margin-bottom: 1.25rem;
       }
 
       /* plot image wrapper */
       .plot-wrap {
         background: #fff;
-        border-radius: 4px;
-        padding: 4px;
-        margin-bottom: 10px;
+        border-radius: 0.25rem;
+        padding: 0.25rem;
+        margin-bottom: 0.625rem;
       }
       .plot-wrap img {
         width: 100%;
-        border-radius: 3px;
+        border-radius: 0.1875rem;
         display: block;
       }
 
@@ -506,15 +506,15 @@
         padding-bottom: 0;
       }
       .title-main {
-        font-size: 46px;
+        font-size: 2.875rem;
         font-weight: 400;
         color: #fff;
         line-height: 1.2;
-        max-width: 680px;
-        margin-bottom: 10px;
+        max-width: 42.5rem;
+        margin-bottom: 0.625rem;
       }
       .title-sub {
-        font-size: 22px;
+        font-size: 1.375rem;
         color: var(--gold);
         font-family: "Courier New", monospace;
       }
@@ -535,31 +535,31 @@
         align-items: center;
         gap: 0;
         overflow-x: auto;
-        padding-bottom: 8px;
-        margin-bottom: 24px;
+        padding-bottom: 0.5rem;
+        margin-bottom: 1.5rem;
       }
       .pipeline-node {
         background: var(--bg-card);
         border: 1.5px solid var(--blue);
-        border-radius: 6px;
-        padding: 12px 14px;
-        min-width: 130px;
+        border-radius: 0.375rem;
+        padding: 0.75rem 0.875rem;
+        min-width: 8.125rem;
         text-align: center;
         flex-shrink: 0;
       }
       .pipeline-arrow {
-        font-size: 18px;
+        font-size: 1.125rem;
         color: var(--gray);
-        padding: 0 6px;
+        padding: 0 0.375rem;
         flex-shrink: 0;
       }
 
       /* result badge */
       .badge {
         font-family: "Courier New", monospace;
-        font-size: 13px;
-        padding: 2px 8px;
-        border-radius: 3px;
+        font-size: 0.8125rem;
+        padding: 0.125rem 0.5rem;
+        border-radius: 0.1875rem;
         border: 0.5px solid;
         display: inline-block;
       }
@@ -583,33 +583,33 @@
       /* method row */
       .method-row {
         display: flex;
-        gap: 14px;
+        gap: 0.875rem;
         align-items: flex-start;
         background: var(--bg-card);
         border: 0.5px solid var(--border);
-        border-radius: 4px;
-        padding: 10px 14px;
-        margin-bottom: 8px;
+        border-radius: 0.25rem;
+        padding: 0.625rem 0.875rem;
+        margin-bottom: 0.5rem;
       }
       .method-num {
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         color: var(--gray);
         flex-shrink: 0;
-        margin-top: 2px;
-        min-width: 20px;
+        margin-top: 0.125rem;
+        min-width: 1.25rem;
       }
       .method-name {
         font-family: "Courier New", monospace;
-        font-size: 13px;
+        font-size: 0.8125rem;
         color: #a8c8f0;
-        margin-bottom: 4px;
+        margin-bottom: 0.25rem;
       }
       .method-name .kw {
         color: var(--gold);
       }
       .method-desc {
-        font-size: 15px;
+        font-size: 0.9375rem;
         color: var(--text-muted);
         line-height: 1.55;
       }
@@ -620,31 +620,31 @@
         align-items: center;
         justify-content: space-between;
         border-top: 0.5px solid var(--border);
-        padding-top: 16px;
-        margin-top: 20px;
+        padding-top: 1rem;
+        margin-top: 1.25rem;
       }
 
       #menu-toggle {
         position: fixed;
-        top: 18px;
-        left: 18px;
-        width: 30px;
-        height: 25px;
+        top: 1.125rem;
+        left: 1.125rem;
+        width: 1.875rem;
+        height: 1.5625rem;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 5px;
+        gap: 0.3125rem;
         cursor: pointer;
         z-index: 300;
         border: 0.5px solid var(--gold-border);
         background: rgba(8, 13, 24, 0.85);
-        border-radius: 4px;
+        border-radius: 0.25rem;
         backdrop-filter: blur(8px);
         transition:
           background 0.2s,
           border-color 0.2s;
-        padding: 4px;
+        padding: 0.25rem;
       }
       #menu-toggle:hover {
         background: rgba(229, 168, 35, 0.12);
@@ -655,16 +655,16 @@
       }
       .menu-icon-bar {
         width: 100%;
-        height: 1.5px;
+        height: 0.0938rem;
         background: var(--gray);
-        border-radius: 1px;
+        border-radius: 0.0625rem;
         transition: background 0.2s;
       }
       #slide-menu {
         position: fixed;
         top: 0;
         left: 0;
-        width: 300px;
+        width: 18.75rem;
         height: 100vh;
         background: #060b15;
         border-right: 0.5px solid var(--border);
@@ -695,7 +695,7 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
-        padding: 20px 20px 16px;
+        padding: 1.25rem 1.25rem 1rem;
         border-bottom: 0.5px solid var(--border);
         flex-shrink: 0;
       }
@@ -712,8 +712,8 @@
         color: var(--gray);
         font-size: 1rem;
         cursor: pointer;
-        padding: 4px 8px;
-        border-radius: 3px;
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.1875rem;
         line-height: 1;
       }
       #menu-close:hover {
@@ -723,12 +723,12 @@
       #menu-list {
         overflow-y: auto;
         flex: 1;
-        padding: 8px 0;
+        padding: 0.5rem 0;
         scrollbar-width: thin;
         scrollbar-color: rgba(0, 85, 162, 0.3) transparent;
       }
       #menu-list::-webkit-scrollbar {
-        width: 3px;
+        width: 0.1875rem;
       }
       #menu-list::-webkit-scrollbar-thumb {
         background: rgba(0, 85, 162, 0.3);
@@ -736,9 +736,9 @@
       .menu-item {
         display: flex;
         align-items: center;
-        gap: 12px;
+        gap: 0.75rem;
         width: 100%;
-        padding: 9px 20px;
+        padding: 0.5625rem 1.25rem;
         background: none;
         border: none;
         cursor: pointer;
@@ -761,7 +761,7 @@
         font-size: 0.6875rem;
         color: var(--dark-gray);
         flex-shrink: 0;
-        min-width: 22px;
+        min-width: 1.375rem;
       }
       .menu-item:hover .menu-num,
       .menu-item.active .menu-num {
@@ -896,20 +896,20 @@
             style="
               display: flex;
               align-items: center;
-              gap: 16px;
-              margin-bottom: 48px;
+              gap: 1rem;
+              margin-bottom: 3rem;
             "
           >
-            <img id="sjsu-logo-title" src="" alt="SJSU" style="height: 52px" />
+            <img id="sjsu-logo-title" src="" alt="SJSU" style="height: 3.25rem" />
             <div
               style="
-                width: 1px;
-                height: 36px;
+                width: 0.0625rem;
+                height: 2.25rem;
                 background: rgba(229, 168, 35, 0.3);
               "
             ></div>
             <div>
-              <div class="mono-label gold" style="margin-bottom: 4px">
+              <div class="mono-label gold" style="margin-bottom: 0.25rem">
                 BME-133
               </div>
               <div class="mono-label">
@@ -923,9 +923,9 @@
           <div class="gold-rule"></div>
           <p
             style="
-              font-size: 15px;
+              font-size: 0.9375rem;
               color: var(--light-gray);
-              margin-bottom: 44px;
+              margin-bottom: 2.75rem;
             "
           >
             Rohit Bhogal &middot; Dania Abuirbaleh &middot; Neha Raj
@@ -934,9 +934,9 @@
           <div
             style="
               display: flex;
-              gap: 10px;
+              gap: 0.625rem;
               flex-wrap: wrap;
-              margin-bottom: 44px;
+              margin-bottom: 2.75rem;
             "
           >
             <span class="tag">OpenCV</span>
@@ -946,7 +946,7 @@
             <span class="tag">FUSeg Dataset</span>
           </div>
 
-          <div class="grid-4" style="max-width: 560px">
+          <div class="grid-4" style="max-width: 35rem">
             <div class="stat-card gold-top">
               <div class="stat-value">1,210</div>
               <div class="stat-label">FUSeg Images</div>
@@ -986,17 +986,17 @@
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 22px;
+                  font-size: 1.375rem;
                   color: var(--gold);
                   font-weight: 700;
-                  margin-bottom: 6px;
+                  margin-bottom: 0.375rem;
                 "
               >
                 1 in 3
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--light-gray);
                   line-height: 1.5;
                 "
@@ -1008,17 +1008,17 @@
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 22px;
+                  font-size: 1.375rem;
                   color: var(--gold);
                   font-weight: 700;
-                  margin-bottom: 6px;
+                  margin-bottom: 0.375rem;
                 "
               >
                 #1 Cause
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--light-gray);
                   line-height: 1.5;
                 "
@@ -1030,17 +1030,17 @@
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 22px;
+                  font-size: 1.375rem;
                   color: var(--gold);
                   font-weight: 700;
-                  margin-bottom: 6px;
+                  margin-bottom: 0.375rem;
                 "
               >
                 Manual
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--light-gray);
                   line-height: 1.5;
                 "
@@ -1053,17 +1053,17 @@
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 22px;
+                  font-size: 1.375rem;
                   color: var(--gold);
                   font-weight: 700;
-                  margin-bottom: 6px;
+                  margin-bottom: 0.375rem;
                 "
               >
                 Active R&amp;D
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--light-gray);
                   line-height: 1.5;
                 "
@@ -1078,10 +1078,10 @@
             <div class="plain-card">
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   font-weight: 500;
                   color: var(--blue);
-                  margin-bottom: 8px;
+                  margin-bottom: 0.5rem;
                   font-family: &quot;Courier New&quot;, monospace;
                 "
               >
@@ -1089,7 +1089,7 @@
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--text-muted);
                   line-height: 1.6;
                 "
@@ -1104,10 +1104,10 @@
             >
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   font-weight: 500;
                   color: var(--gold);
-                  margin-bottom: 8px;
+                  margin-bottom: 0.5rem;
                   font-family: &quot;Courier New&quot;, monospace;
                 "
               >
@@ -1115,7 +1115,7 @@
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--text-muted);
                   line-height: 1.6;
                 "
@@ -1129,7 +1129,7 @@
           <div class="gold-info">
             <span class="mono-label gold" style="display: inline"
               >Our approach: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Build an interpretable classical baseline — explain every
               decision the algorithm makes.</span
             >
@@ -1155,10 +1155,10 @@
 
           <p
             style="
-              font-size: 15px;
+              font-size: 0.9375rem;
               color: var(--text-muted);
               font-style: italic;
-              margin-bottom: 20px;
+              margin-bottom: 1.25rem;
             "
           >
             This motivates every engineering choice that follows.
@@ -1168,16 +1168,16 @@
             <div
               style="
                 font-family: &quot;Courier New&quot;, monospace;
-                font-size: 13px;
+                font-size: 0.8125rem;
                 color: var(--gold);
-                margin-bottom: 4px;
+                margin-bottom: 0.25rem;
               "
             >
               01 — Color Overlap
             </div>
             <div
               style="
-                font-size: 15px;
+                font-size: 0.9375rem;
                 color: var(--text-muted);
                 line-height: 1.55;
               "
@@ -1190,16 +1190,16 @@
             <div
               style="
                 font-family: &quot;Courier New&quot;, monospace;
-                font-size: 13px;
+                font-size: 0.8125rem;
                 color: var(--gold);
-                margin-bottom: 4px;
+                margin-bottom: 0.25rem;
               "
             >
               02 — Inter-patient Variability
             </div>
             <div
               style="
-                font-size: 15px;
+                font-size: 0.9375rem;
                 color: var(--text-muted);
                 line-height: 1.55;
               "
@@ -1212,16 +1212,16 @@
             <div
               style="
                 font-family: &quot;Courier New&quot;, monospace;
-                font-size: 13px;
+                font-size: 0.8125rem;
                 color: var(--gold);
-                margin-bottom: 4px;
+                margin-bottom: 0.25rem;
               "
             >
               03 — Granulation Confusion
             </div>
             <div
               style="
-                font-size: 15px;
+                font-size: 0.9375rem;
                 color: var(--text-muted);
                 line-height: 1.55;
               "
@@ -1234,16 +1234,16 @@
             <div
               style="
                 font-family: &quot;Courier New&quot;, monospace;
-                font-size: 13px;
+                font-size: 0.8125rem;
                 color: var(--gold);
-                margin-bottom: 4px;
+                margin-bottom: 0.25rem;
               "
             >
               04 — Slough Confusion
             </div>
             <div
               style="
-                font-size: 15px;
+                font-size: 0.9375rem;
                 color: var(--text-muted);
                 line-height: 1.55;
               "
@@ -1256,16 +1256,16 @@
             <div
               style="
                 font-family: &quot;Courier New&quot;, monospace;
-                font-size: 13px;
+                font-size: 0.8125rem;
                 color: var(--gold);
-                margin-bottom: 4px;
+                margin-bottom: 0.25rem;
               "
             >
               05 — No Universal Threshold
             </div>
             <div
               style="
-                font-size: 15px;
+                font-size: 0.9375rem;
                 color: var(--text-muted);
                 line-height: 1.55;
               "
@@ -1275,10 +1275,10 @@
             </div>
           </div>
 
-          <div class="blue-info mt-12" style="margin-top: 12px">
+          <div class="blue-info mt-12" style="margin-top: 0.75rem">
             <span class="mono-label gold" style="display: inline"
               >Bottom line: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >The problem is not algorithmic complexity — it is the fundamental
               ambiguity of the color signal. This is why the field shifted to
               learned representations.</span
@@ -1307,34 +1307,34 @@
             <div
               style="
                 background: var(--bg-card);
-                border: 0.5px solid var(--border);
-                border-radius: 4px;
-                padding: 10px 14px;
-                margin-bottom: 8px;
+                border: 0.0312rem solid var(--border);
+                border-radius: 0.25rem;
+                padding: 0.625rem 0.875rem;
+                margin-bottom: 0.5rem;
                 display: flex;
-                gap: 14px;
+                gap: 0.875rem;
                 align-items: flex-start;
               "
             >
               <span
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gray);
-                  min-width: 20px;
+                  min-width: 1.25rem;
                 "
                 >01</span
               >
               <div>
                 <div
-                  style="font-size: 15px; font-weight: 500; margin-bottom: 4px"
+                  style="font-size: 0.9375rem; font-weight: 500; margin-bottom: 0.25rem"
                 >
                   RGB Thresholding
                   <span class="badge badge-red">Low robustness</span>
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -1347,42 +1347,42 @@
             <div
               style="
                 background: rgba(229, 168, 35, 0.07);
-                border: 0.5px solid var(--gold-border);
-                border-radius: 4px;
-                padding: 10px 14px;
-                margin-bottom: 8px;
+                border: 0.0312rem solid var(--gold-border);
+                border-radius: 0.25rem;
+                padding: 0.625rem 0.875rem;
+                margin-bottom: 0.5rem;
                 display: flex;
-                gap: 14px;
+                gap: 0.875rem;
                 align-items: flex-start;
               "
             >
               <span
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gray);
-                  min-width: 20px;
+                  min-width: 1.25rem;
                 "
                 >02</span
               >
               <div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     font-weight: 500;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   HSV Thresholding
                   <span class="badge badge-gold">Medium robustness</span>
-                  <span class="tag" style="font-size: 13px; padding: 2px 8px"
+                  <span class="tag" style="font-size: 0.8125rem; padding: 0.125rem 0.5rem"
                     >← OUR METHOD</span
                   >
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -1395,34 +1395,34 @@
             <div
               style="
                 background: var(--bg-card);
-                border: 0.5px solid var(--border);
-                border-radius: 4px;
-                padding: 10px 14px;
-                margin-bottom: 8px;
+                border: 0.0312rem solid var(--border);
+                border-radius: 0.25rem;
+                padding: 0.625rem 0.875rem;
+                margin-bottom: 0.5rem;
                 display: flex;
-                gap: 14px;
+                gap: 0.875rem;
                 align-items: flex-start;
               "
             >
               <span
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gray);
-                  min-width: 20px;
+                  min-width: 1.25rem;
                 "
                 >03</span
               >
               <div>
                 <div
-                  style="font-size: 15px; font-weight: 500; margin-bottom: 4px"
+                  style="font-size: 0.9375rem; font-weight: 500; margin-bottom: 0.25rem"
                 >
                   LAB Color Space
                   <span class="badge badge-gold">Medium-High</span>
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -1435,34 +1435,34 @@
             <div
               style="
                 background: var(--bg-card);
-                border: 0.5px solid var(--border);
-                border-radius: 4px;
-                padding: 10px 14px;
-                margin-bottom: 8px;
+                border: 0.0312rem solid var(--border);
+                border-radius: 0.25rem;
+                padding: 0.625rem 0.875rem;
+                margin-bottom: 0.5rem;
                 display: flex;
-                gap: 14px;
+                gap: 0.875rem;
                 align-items: flex-start;
               "
             >
               <span
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gray);
-                  min-width: 20px;
+                  min-width: 1.25rem;
                 "
                 >04</span
               >
               <div>
                 <div
-                  style="font-size: 15px; font-weight: 500; margin-bottom: 4px"
+                  style="font-size: 0.9375rem; font-weight: 500; margin-bottom: 0.25rem"
                 >
                   K-means Clustering
                   <span class="badge badge-gold">Medium</span>
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -1475,34 +1475,34 @@
             <div
               style="
                 background: var(--bg-card);
-                border: 0.5px solid var(--border);
-                border-radius: 4px;
-                padding: 10px 14px;
-                margin-bottom: 8px;
+                border: 0.0312rem solid var(--border);
+                border-radius: 0.25rem;
+                padding: 0.625rem 0.875rem;
+                margin-bottom: 0.5rem;
                 display: flex;
-                gap: 14px;
+                gap: 0.875rem;
                 align-items: flex-start;
               "
             >
               <span
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gray);
-                  min-width: 20px;
+                  min-width: 1.25rem;
                 "
                 >05</span
               >
               <div>
                 <div
-                  style="font-size: 15px; font-weight: 500; margin-bottom: 4px"
+                  style="font-size: 0.9375rem; font-weight: 500; margin-bottom: 0.25rem"
                 >
                   Region Growing / Active Contours
                   <span class="badge badge-gold">Medium</span>
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -1515,34 +1515,34 @@
             <div
               style="
                 background: var(--bg-card);
-                border: 0.5px solid var(--border);
-                border-radius: 4px;
-                padding: 10px 14px;
-                margin-bottom: 8px;
+                border: 0.0312rem solid var(--border);
+                border-radius: 0.25rem;
+                padding: 0.625rem 0.875rem;
+                margin-bottom: 0.5rem;
                 display: flex;
-                gap: 14px;
+                gap: 0.875rem;
                 align-items: flex-start;
               "
             >
               <span
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gray);
-                  min-width: 20px;
+                  min-width: 1.25rem;
                 "
                 >06</span
               >
               <div>
                 <div
-                  style="font-size: 15px; font-weight: 500; margin-bottom: 4px"
+                  style="font-size: 0.9375rem; font-weight: 500; margin-bottom: 0.25rem"
                 >
                   ML on Hand-crafted Features
                   <span class="badge badge-green">High</span>
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -1557,7 +1557,7 @@
           <div class="blue-info">
             <span class="mono-label gold" style="display: inline"
               >Why HSV: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Directly maps to clinical tissue colors. Interpretable,
               calibratable, and well-documented in wound care literature.</span
             >
@@ -1588,20 +1588,20 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 34px;
+                    font-size: 2.125rem;
                     color: #c0392b;
                     font-weight: 700;
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                   "
                 >
                   0.30–0.45
                 </div>
                 <div
                   style="
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--gray);
                     font-family: &quot;Courier New&quot;, monospace;
-                    margin-bottom: 14px;
+                    margin-bottom: 0.875rem;
                   "
                 >
                   IoU on DFU datasets (literature)
@@ -1623,20 +1623,20 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 34px;
+                    font-size: 2.125rem;
                     color: var(--gold);
                     font-weight: 700;
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                   "
                 >
                   0.85+
                 </div>
                 <div
                   style="
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--gray);
                     font-family: &quot;Courier New&quot;, monospace;
-                    margin-bottom: 14px;
+                    margin-bottom: 0.875rem;
                   "
                 >
                   IoU on DFU datasets
@@ -1650,10 +1650,10 @@
           </div>
 
           <div class="gold-info mb-12">
-            <div class="mono-label gold mb-8" style="margin-bottom: 6px">
+            <div class="mono-label gold mb-8" style="margin-bottom: 0.375rem">
               FUSeg Challenge 2021
             </div>
-            <span style="font-size: 15px; color: var(--light-gray)"
+            <span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Best submission:
               <span
                 style="
@@ -1668,7 +1668,7 @@
           <div class="blue-info">
             <span class="mono-label gold" style="display: inline"
               >Our role: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Our classical pipeline is an interpretable baseline — we can
               explain every decision the algorithm makes. This is what DL learns
               automatically, made explicit.</span
@@ -1696,18 +1696,18 @@
               <div
                 style="
                   display: flex;
-                  gap: 14px;
+                  gap: 0.875rem;
                   align-items: flex-start;
-                  margin-bottom: 12px;
+                  margin-bottom: 0.75rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 22px;
+                    font-size: 1.375rem;
                     color: var(--gold);
                     font-weight: 700;
-                    min-width: 90px;
+                    min-width: 5.625rem;
                     line-height: 1;
                   "
                 >
@@ -1715,7 +1715,7 @@
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--light-gray);
                     line-height: 1.5;
                   "
@@ -1726,18 +1726,18 @@
               <div
                 style="
                   display: flex;
-                  gap: 14px;
+                  gap: 0.875rem;
                   align-items: flex-start;
-                  margin-bottom: 12px;
+                  margin-bottom: 0.75rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 22px;
+                    font-size: 1.375rem;
                     color: var(--gold);
                     font-weight: 700;
-                    min-width: 90px;
+                    min-width: 5.625rem;
                     line-height: 1;
                   "
                 >
@@ -1745,7 +1745,7 @@
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--light-gray);
                     line-height: 1.5;
                   "
@@ -1756,18 +1756,18 @@
               <div
                 style="
                   display: flex;
-                  gap: 14px;
+                  gap: 0.875rem;
                   align-items: flex-start;
-                  margin-bottom: 12px;
+                  margin-bottom: 0.75rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 22px;
+                    font-size: 1.375rem;
                     color: var(--gold);
                     font-weight: 700;
-                    min-width: 90px;
+                    min-width: 5.625rem;
                     line-height: 1;
                   "
                 >
@@ -1775,7 +1775,7 @@
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--light-gray);
                     line-height: 1.5;
                   "
@@ -1786,18 +1786,18 @@
               <div
                 style="
                   display: flex;
-                  gap: 14px;
+                  gap: 0.875rem;
                   align-items: flex-start;
-                  margin-bottom: 20px;
+                  margin-bottom: 1.25rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 22px;
+                    font-size: 1.375rem;
                     color: var(--gold);
                     font-weight: 700;
-                    min-width: 90px;
+                    min-width: 5.625rem;
                     line-height: 1;
                   "
                 >
@@ -1805,7 +1805,7 @@
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--light-gray);
                     line-height: 1.5;
                   "
@@ -1816,7 +1816,7 @@
               <div class="blue-info">
                 <span class="mono-label gold" style="display: inline"
                   >Access: </span
-                ><span style="font-size: 15px; color: var(--light-gray)"
+                ><span style="font-size: 0.9375rem; color: var(--light-gray)"
                   >FUSeg Challenge 2021 — publicly available at Grand
                   Challenge.</span
                 >
@@ -1846,7 +1846,7 @@
                 <div class="mono-label gold mb-8">Large area threshold</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -1877,9 +1877,9 @@
 
           <p
             style="
-              font-size: 15px;
+              font-size: 0.9375rem;
               color: var(--text-muted);
-              margin-bottom: 20px;
+              margin-bottom: 1.25rem;
             "
           >
             End-to-end classical CV pipeline — color coded by class ownership.
@@ -1887,12 +1887,12 @@
 
           <div class="pipeline-wrap mb-20">
             <div class="pipeline-node" style="border-color: var(--gray)">
-              <div style="font-size: 14px; color: var(--gray)">Raw Image</div>
+              <div style="font-size: 0.875rem; color: var(--gray)">Raw Image</div>
               <div
                 style="
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--text-muted);
-                  margin-top: 4px;
+                  margin-top: 0.25rem;
                 "
               >
                 FUSeg .jpg input
@@ -1900,14 +1900,14 @@
             </div>
             <div class="pipeline-arrow">→</div>
             <div class="pipeline-node" style="border-color: var(--blue)">
-              <div style="font-size: 14px; color: var(--blue)">
+              <div style="font-size: 0.875rem; color: var(--blue)">
                 Preprocessing
               </div>
               <div
                 style="
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--text-muted);
-                  margin-top: 4px;
+                  margin-top: 0.25rem;
                 "
               >
                 Resize · Blur · HSV
@@ -1915,12 +1915,12 @@
             </div>
             <div class="pipeline-arrow">→</div>
             <div class="pipeline-node" style="border-color: #1a5fa8">
-              <div style="font-size: 14px; color: #5aa8f0">Segmentation</div>
+              <div style="font-size: 0.875rem; color: #5aa8f0">Segmentation</div>
               <div
                 style="
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--text-muted);
-                  margin-top: 4px;
+                  margin-top: 0.25rem;
                 "
               >
                 HSV masks · Morphology
@@ -1928,14 +1928,14 @@
             </div>
             <div class="pipeline-arrow">→</div>
             <div class="pipeline-node" style="border-color: #0f7a5a">
-              <div style="font-size: 14px; color: #3acb96">
+              <div style="font-size: 0.875rem; color: #3acb96">
                 Feature Extraction
               </div>
               <div
                 style="
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--text-muted);
-                  margin-top: 4px;
+                  margin-top: 0.25rem;
                 "
               >
                 Area · Brightness · Metrics
@@ -1943,14 +1943,14 @@
             </div>
             <div class="pipeline-arrow">→</div>
             <div class="pipeline-node" style="border-color: #8a4f00">
-              <div style="font-size: 14px; color: #d4860a">
+              <div style="font-size: 0.875rem; color: #d4860a">
                 Severity Classification
               </div>
               <div
                 style="
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--text-muted);
-                  margin-top: 4px;
+                  margin-top: 0.25rem;
                 "
               >
                 Tissue composition · Score
@@ -1958,12 +1958,12 @@
             </div>
             <div class="pipeline-arrow">→</div>
             <div class="pipeline-node" style="border-color: var(--gold)">
-              <div style="font-size: 14px; color: var(--gold)">Output</div>
+              <div style="font-size: 0.875rem; color: var(--gold)">Output</div>
               <div
                 style="
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--text-muted);
-                  margin-top: 4px;
+                  margin-top: 0.25rem;
                 "
               >
                 Overlays · 9 plots · CSV
@@ -1973,12 +1973,12 @@
 
           <div class="mono-label mb-12">Class ownership</div>
           <div class="grid-2 gap-8">
-            <div class="plain-card" style="display: flex; gap: 10px">
+            <div class="plain-card" style="display: flex; gap: 0.625rem">
               <div
                 style="
-                  width: 3px;
+                  width: 0.1875rem;
                   background: #5aa8f0;
-                  border-radius: 2px;
+                  border-radius: 0.125rem;
                   flex-shrink: 0;
                 "
               ></div>
@@ -1986,23 +1986,23 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
-                    margin-bottom: 3px;
+                    font-size: 0.875rem;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   WoundSegmenter
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Preprocessing, masking, contour detection, IoU
                 </div>
               </div>
             </div>
-            <div class="plain-card" style="display: flex; gap: 10px">
+            <div class="plain-card" style="display: flex; gap: 0.625rem">
               <div
                 style="
-                  width: 3px;
+                  width: 0.1875rem;
                   background: #3acb96;
-                  border-radius: 2px;
+                  border-radius: 0.125rem;
                   flex-shrink: 0;
                 "
               ></div>
@@ -2010,23 +2010,23 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
-                    margin-bottom: 3px;
+                    font-size: 0.875rem;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   WoundAreaAnalyzer
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Area, brightness, failure analysis, statistics
                 </div>
               </div>
             </div>
-            <div class="plain-card" style="display: flex; gap: 10px">
+            <div class="plain-card" style="display: flex; gap: 0.625rem">
               <div
                 style="
-                  width: 3px;
+                  width: 0.1875rem;
                   background: #3acb96;
-                  border-radius: 2px;
+                  border-radius: 0.125rem;
                   flex-shrink: 0;
                 "
               ></div>
@@ -2034,23 +2034,23 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
-                    margin-bottom: 3px;
+                    font-size: 0.875rem;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   MorphologyAnalyzer
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Circularity, convexity, boundary complexity
                 </div>
               </div>
             </div>
-            <div class="plain-card" style="display: flex; gap: 10px">
+            <div class="plain-card" style="display: flex; gap: 0.625rem">
               <div
                 style="
-                  width: 3px;
+                  width: 0.1875rem;
                   background: #d4860a;
-                  border-radius: 2px;
+                  border-radius: 0.125rem;
                   flex-shrink: 0;
                 "
               ></div>
@@ -2058,23 +2058,23 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
-                    margin-bottom: 3px;
+                    font-size: 0.875rem;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   SeverityClassifier
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Tissue composition, composite severity scoring
                 </div>
               </div>
             </div>
-            <div class="plain-card" style="display: flex; gap: 10px">
+            <div class="plain-card" style="display: flex; gap: 0.625rem">
               <div
                 style="
-                  width: 3px;
+                  width: 0.1875rem;
                   background: var(--blue);
-                  border-radius: 2px;
+                  border-radius: 0.125rem;
                   flex-shrink: 0;
                 "
               ></div>
@@ -2082,13 +2082,13 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
-                    margin-bottom: 3px;
+                    font-size: 0.875rem;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   WoundDataset
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Loading, validation, output directory setup
                 </div>
               </div>
@@ -2117,14 +2117,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--gold);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   OpenCV
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Image loading, HSV conversion, morphological ops, contour
                   detection
                 </div>
@@ -2133,14 +2133,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--gold);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   NumPy
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Mask math, IoU computation, tissue percentage calculations
                 </div>
               </div>
@@ -2148,14 +2148,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--gold);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   Pandas
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Results DataFrame, statistics aggregation
                 </div>
               </div>
@@ -2163,14 +2163,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--gold);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   Matplotlib
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   All 9 publication-quality plots
                 </div>
               </div>
@@ -2181,9 +2181,9 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   WoundSegmenter
@@ -2191,7 +2191,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                     line-height: 1.8;
                   "
@@ -2207,9 +2207,9 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   WoundAreaAnalyzer
@@ -2217,7 +2217,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                     line-height: 1.8;
                   "
@@ -2233,9 +2233,9 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   MorphologyAnalyzer
@@ -2243,7 +2243,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                     line-height: 1.8;
                   "
@@ -2258,9 +2258,9 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   SeverityClassifier
@@ -2268,7 +2268,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                     line-height: 1.8;
                   "
@@ -2281,9 +2281,9 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 5px;
+                    margin-bottom: 0.3125rem;
                   "
                 >
                   WoundDataset
@@ -2291,7 +2291,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                     line-height: 1.8;
                   "
@@ -2329,16 +2329,16 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   H — Hue
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -2351,16 +2351,16 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   S — Saturation
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -2373,16 +2373,16 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   V — Value
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -2391,7 +2391,7 @@
                   slough.
                 </div>
               </div>
-              <div class="mono-label gold" style="margin: 16px 0 10px">
+              <div class="mono-label gold" style="margin: 1rem 0 0.625rem">
                 Multi-strategy Masking
               </div>
               <div class="code-block">
@@ -2413,16 +2413,16 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   MORPH_CLOSE
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -2435,16 +2435,16 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   MORPH_OPEN
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.5;
                   "
@@ -2489,7 +2489,7 @@
           <div class="blue-info mb-16">
             <span class="mono-label gold" style="display: inline"
               >Responsibility: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Core segmentation class. Preprocessing → masking → contour
               extraction → IoU → overlay generation. Contains the most logical
               branching of any class.</span
@@ -2559,10 +2559,10 @@
               </div>
             </div>
           </div>
-          <div class="gold-info" style="margin-top: 12px">
+          <div class="gold-info" style="margin-top: 0.75rem">
             <span class="mono-label gold" style="display: inline"
               >Key complexity: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Hue wraps at 0/179 in OpenCV — granulation detection spans both
               ends of the H channel. Requires two separate mask comparisons
               combined with OR logic.</span
@@ -2587,7 +2587,7 @@
           <div class="blue-info mb-16">
             <span class="mono-label gold" style="display: inline"
               >Responsibility: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Area measurement, brightness analysis, IoU classification,
               failure diagnosis, and dataset-level statistics.</span
             >
@@ -2654,10 +2654,10 @@
               </div>
             </div>
           </div>
-          <div class="gold-info" style="margin-top: 12px">
+          <div class="gold-info" style="margin-top: 0.75rem">
             <span class="mono-label gold" style="display: inline"
               >Two-pass design: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >median_area cannot be set until all images are processed. First
               pass: segment all. Second pass: classify failures using the
               computed median.</span
@@ -2686,9 +2686,9 @@
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--text-muted);
-                  margin-bottom: 14px;
+                  margin-bottom: 0.875rem;
                   line-height: 1.6;
                 "
               >
@@ -2731,14 +2731,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 3px;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   Circularity
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Overall shape regularity. 1.0 = perfect circle. DFU wounds are
                   far from circular.
                 </div>
@@ -2747,14 +2747,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 3px;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   Convexity
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Captures indentations and "bites" taken out of the boundary.
                 </div>
               </div>
@@ -2762,14 +2762,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--blue);
-                    margin-bottom: 3px;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   P/A Ratio
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Boundary roughness. Higher = more ragged edge per unit area.
                 </div>
               </div>
@@ -2798,9 +2798,9 @@
               </div>
               <div
                 style="
-                  font-size: 15px;
+                  font-size: 0.9375rem;
                   color: var(--text-muted);
-                  margin-bottom: 12px;
+                  margin-bottom: 0.75rem;
                   line-height: 1.6;
                 "
               >
@@ -2810,18 +2810,18 @@
               <div
                 style="
                   background: var(--bg-card);
-                  border-left: 3px solid #555;
-                  border-radius: 0 4px 4px 0;
-                  padding: 10px 14px;
-                  margin-bottom: 8px;
+                  border-left: 0.1875rem solid #555;
+                  border-radius: 0 0.25rem 0.25rem 0;
+                  padding: 0.625rem 0.875rem;
+                  margin-bottom: 0.5rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gray);
-                    margin-bottom: 3px;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   Necrotic
@@ -2829,7 +2829,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                   "
                 >
@@ -2839,18 +2839,18 @@
               <div
                 style="
                   background: var(--bg-card);
-                  border-left: 3px solid #c8a830;
-                  border-radius: 0 4px 4px 0;
-                  padding: 10px 14px;
-                  margin-bottom: 8px;
+                  border-left: 0.1875rem solid #c8a830;
+                  border-radius: 0 0.25rem 0.25rem 0;
+                  padding: 0.625rem 0.875rem;
+                  margin-bottom: 0.5rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: #c8a830;
-                    margin-bottom: 3px;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   Slough
@@ -2858,7 +2858,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                   "
                 >
@@ -2868,18 +2868,18 @@
               <div
                 style="
                   background: var(--bg-card);
-                  border-left: 3px solid #c84040;
-                  border-radius: 0 4px 4px 0;
-                  padding: 10px 14px;
-                  margin-bottom: 8px;
+                  border-left: 0.1875rem solid #c84040;
+                  border-radius: 0 0.25rem 0.25rem 0;
+                  padding: 0.625rem 0.875rem;
+                  margin-bottom: 0.5rem;
                 "
               >
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: #c84040;
-                    margin-bottom: 3px;
+                    margin-bottom: 0.1875rem;
                   "
                 >
                   Granulation
@@ -2887,7 +2887,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--text-muted);
                   "
                 >
@@ -2923,7 +2923,7 @@
               <div class="mono-label gold mb-12">Clinical rationale</div>
               <div
                 style="
-                  font-size: 14px;
+                  font-size: 0.875rem;
                   color: var(--text-muted);
                   line-height: 1.85;
                 "
@@ -2961,7 +2961,7 @@
           <div class="blue-info mb-16">
             <span class="mono-label gold" style="display: inline"
               >Responsibility: </span
-            ><span style="font-size: 15px; color: var(--light-gray)"
+            ><span style="font-size: 0.9375rem; color: var(--light-gray)"
               >Infrastructure class. Loading, validation, auto-correction, and
               output directory management. Keeps all I/O logic separate from
               analysis.</span
@@ -3015,17 +3015,17 @@
                 <div class="mono-label gold mb-8">FUSeg-specific detail</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
                 >
                   FUSeg masks use pixel value
-                  <code style="color: var(--light-gray); font-size: 13px"
+                  <code style="color: var(--light-gray); font-size: 0.8125rem"
                     >1</code
                   >
                   for wound, not
-                  <code style="color: var(--light-gray); font-size: 13px"
+                  <code style="color: var(--light-gray); font-size: 0.8125rem"
                     >255</code
                   >. This is non-standard — OpenCV expects 255/0. Our pipeline
                   auto-normalizes on load.
@@ -3062,19 +3062,19 @@
             </div>
             <img id="sjsu-logo-15" src="" alt="SJSU" class="sjsu-logo" />
           </div>
-          <div style="display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; flex-direction: column; gap: 1rem">
             <div
               class="plain-card"
-              style="display: flex; gap: 16px; align-items: flex-start"
+              style="display: flex; gap: 1rem; align-items: flex-start"
             >
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gold);
                   flex-shrink: 0;
                   letter-spacing: 0.1em;
-                  padding-top: 2px;
+                  padding-top: 0.125rem;
                 "
               >
                 AIM 1
@@ -3082,9 +3082,9 @@
               <div>
                 <div
                   style="
-                    font-size: 16px;
+                    font-size: 1rem;
                     color: #fff;
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                     line-height: 1.4;
                   "
                 >
@@ -3092,31 +3092,31 @@
                 </div>
                 <div
                   style="
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--blue);
                     font-family: &quot;Courier New&quot;, monospace;
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   Metric: IoU vs expert ground truth masks
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   WoundSegmenter + WoundAreaAnalyzer on 200-image validation set
                 </div>
               </div>
             </div>
             <div
               class="plain-card"
-              style="display: flex; gap: 16px; align-items: flex-start"
+              style="display: flex; gap: 1rem; align-items: flex-start"
             >
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gold);
                   flex-shrink: 0;
                   letter-spacing: 0.1em;
-                  padding-top: 2px;
+                  padding-top: 0.125rem;
                 "
               >
                 AIM 2
@@ -3124,9 +3124,9 @@
               <div>
                 <div
                   style="
-                    font-size: 16px;
+                    font-size: 1rem;
                     color: #fff;
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                     line-height: 1.4;
                   "
                 >
@@ -3135,31 +3135,31 @@
                 </div>
                 <div
                   style="
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--blue);
                     font-family: &quot;Courier New&quot;, monospace;
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   Metric: Circularity, convexity, boundary class vs IoU scatter
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   MorphologyAnalyzer on 101 successful segmentations
                 </div>
               </div>
             </div>
             <div
               class="plain-card"
-              style="display: flex; gap: 16px; align-items: flex-start"
+              style="display: flex; gap: 1rem; align-items: flex-start"
             >
               <div
                 style="
                   font-family: &quot;Courier New&quot;, monospace;
-                  font-size: 13px;
+                  font-size: 0.8125rem;
                   color: var(--gold);
                   flex-shrink: 0;
                   letter-spacing: 0.1em;
-                  padding-top: 2px;
+                  padding-top: 0.125rem;
                 "
               >
                 AIM 3
@@ -3167,9 +3167,9 @@
               <div>
                 <div
                   style="
-                    font-size: 16px;
+                    font-size: 1rem;
                     color: #fff;
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                     line-height: 1.4;
                   "
                 >
@@ -3178,15 +3178,15 @@
                 </div>
                 <div
                   style="
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--blue);
                     font-family: &quot;Courier New&quot;, monospace;
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   Metric: Severity distribution and tissue composition breakdown
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   SeverityClassifier using composite scoring across 4 conditions
                 </div>
               </div>
@@ -3240,7 +3240,7 @@
                 <div class="mono-label gold mb-8">Key finding</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3282,16 +3282,16 @@
                 <div
                   style="
                     background: var(--bg-card);
-                    border-top: 2px solid #f07070;
-                    padding: 12px 8px;
-                    border-radius: 0 0 4px 4px;
+                    border-top: 0.125rem solid #f07070;
+                    padding: 0.75rem 0.5rem;
+                    border-radius: 0 0 0.25rem 0.25rem;
                     text-align: center;
                   "
                 >
                   <div
                     style="
                       font-family: &quot;Courier New&quot;, monospace;
-                      font-size: 24px;
+                      font-size: 1.5rem;
                       color: #f07070;
                       font-weight: 700;
                     "
@@ -3300,9 +3300,9 @@
                   </div>
                   <div
                     style="
-                      font-size: 13px;
+                      font-size: 0.8125rem;
                       color: var(--gray);
-                      margin-top: 4px;
+                      margin-top: 0.25rem;
                       font-family: &quot;Courier New&quot;, monospace;
                     "
                   >
@@ -3312,16 +3312,16 @@
                 <div
                   style="
                     background: var(--bg-card);
-                    border-top: 2px solid var(--gold);
-                    padding: 12px 8px;
-                    border-radius: 0 0 4px 4px;
+                    border-top: 0.125rem solid var(--gold);
+                    padding: 0.75rem 0.5rem;
+                    border-radius: 0 0 0.25rem 0.25rem;
                     text-align: center;
                   "
                 >
                   <div
                     style="
                       font-family: &quot;Courier New&quot;, monospace;
-                      font-size: 24px;
+                      font-size: 1.5rem;
                       color: var(--gold);
                       font-weight: 700;
                     "
@@ -3330,9 +3330,9 @@
                   </div>
                   <div
                     style="
-                      font-size: 13px;
+                      font-size: 0.8125rem;
                       color: var(--gray);
-                      margin-top: 4px;
+                      margin-top: 0.25rem;
                       font-family: &quot;Courier New&quot;, monospace;
                     "
                   >
@@ -3342,16 +3342,16 @@
                 <div
                   style="
                     background: var(--bg-card);
-                    border-top: 2px solid #6be36b;
-                    padding: 12px 8px;
-                    border-radius: 0 0 4px 4px;
+                    border-top: 0.125rem solid #6be36b;
+                    padding: 0.75rem 0.5rem;
+                    border-radius: 0 0 0.25rem 0.25rem;
                     text-align: center;
                   "
                 >
                   <div
                     style="
                       font-family: &quot;Courier New&quot;, monospace;
-                      font-size: 24px;
+                      font-size: 1.5rem;
                       color: #6be36b;
                       font-weight: 700;
                     "
@@ -3360,9 +3360,9 @@
                   </div>
                   <div
                     style="
-                      font-size: 13px;
+                      font-size: 0.8125rem;
                       color: var(--gray);
-                      margin-top: 4px;
+                      margin-top: 0.25rem;
                       font-family: &quot;Courier New&quot;, monospace;
                     "
                   >
@@ -3374,7 +3374,7 @@
                 <div class="mono-label gold mb-8">Finding</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3388,7 +3388,7 @@
               <div class="gold-info">
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3432,16 +3432,16 @@
                 <div
                   style="
                     background: var(--bg-card);
-                    border-top: 2px solid #6be36b;
-                    padding: 12px 8px;
-                    border-radius: 0 0 4px 4px;
+                    border-top: 0.125rem solid #6be36b;
+                    padding: 0.75rem 0.5rem;
+                    border-radius: 0 0 0.25rem 0.25rem;
                     text-align: center;
                   "
                 >
                   <div
                     style="
                       font-family: &quot;Courier New&quot;, monospace;
-                      font-size: 24px;
+                      font-size: 1.5rem;
                       color: #6be36b;
                       font-weight: 700;
                     "
@@ -3450,9 +3450,9 @@
                   </div>
                   <div
                     style="
-                      font-size: 13px;
+                      font-size: 0.8125rem;
                       color: var(--gray);
-                      margin-top: 4px;
+                      margin-top: 0.25rem;
                       font-family: &quot;Courier New&quot;, monospace;
                     "
                   >
@@ -3462,16 +3462,16 @@
                 <div
                   style="
                     background: var(--bg-card);
-                    border-top: 2px solid var(--gold);
-                    padding: 12px 8px;
-                    border-radius: 0 0 4px 4px;
+                    border-top: 0.125rem solid var(--gold);
+                    padding: 0.75rem 0.5rem;
+                    border-radius: 0 0 0.25rem 0.25rem;
                     text-align: center;
                   "
                 >
                   <div
                     style="
                       font-family: &quot;Courier New&quot;, monospace;
-                      font-size: 24px;
+                      font-size: 1.5rem;
                       color: var(--gold);
                       font-weight: 700;
                     "
@@ -3480,9 +3480,9 @@
                   </div>
                   <div
                     style="
-                      font-size: 13px;
+                      font-size: 0.8125rem;
                       color: var(--gray);
-                      margin-top: 4px;
+                      margin-top: 0.25rem;
                       font-family: &quot;Courier New&quot;, monospace;
                     "
                   >
@@ -3492,16 +3492,16 @@
                 <div
                   style="
                     background: var(--bg-card);
-                    border-top: 2px solid #f07070;
-                    padding: 12px 8px;
-                    border-radius: 0 0 4px 4px;
+                    border-top: 0.125rem solid #f07070;
+                    padding: 0.75rem 0.5rem;
+                    border-radius: 0 0 0.25rem 0.25rem;
                     text-align: center;
                   "
                 >
                   <div
                     style="
                       font-family: &quot;Courier New&quot;, monospace;
-                      font-size: 24px;
+                      font-size: 1.5rem;
                       color: #f07070;
                       font-weight: 700;
                     "
@@ -3510,9 +3510,9 @@
                   </div>
                   <div
                     style="
-                      font-size: 13px;
+                      font-size: 0.8125rem;
                       color: var(--gray);
-                      margin-top: 4px;
+                      margin-top: 0.25rem;
                       font-family: &quot;Courier New&quot;, monospace;
                     "
                   >
@@ -3524,7 +3524,7 @@
                 <div class="mono-label gold mb-8">Finding</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3538,7 +3538,7 @@
                 <div class="mono-label gold mb-8">Implication</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3573,7 +3573,7 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 32px;
+                    font-size: 2rem;
                     color: #f07070;
                     font-weight: 700;
                   "
@@ -3582,17 +3582,17 @@
                 </div>
                 <div
                   style="
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--gray);
                     font-family: &quot;Courier New&quot;, monospace;
-                    margin-bottom: 10px;
+                    margin-bottom: 0.625rem;
                   "
                 >
                   Our mean IoU
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3622,17 +3622,17 @@
               <div class="plain-card mb-10">
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     font-weight: 500;
                     color: var(--light-gray);
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                   "
                 >
                   Color ambiguity is fundamental
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.55;
                   "
@@ -3644,17 +3644,17 @@
               <div class="plain-card mb-10">
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     font-weight: 500;
                     color: var(--light-gray);
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                   "
                 >
                   Interpretable baseline has value
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.55;
                   "
@@ -3666,17 +3666,17 @@
               <div class="plain-card mb-12">
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     font-weight: 500;
                     color: var(--light-gray);
-                    margin-bottom: 6px;
+                    margin-bottom: 0.375rem;
                   "
                 >
                   Strong motivation for DL
                 </div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.55;
                   "
@@ -3727,11 +3727,11 @@
               <div class="bullet">
                 5 well-documented classes with clear separation of concerns
               </div>
-              <div class="plain-card" style="margin-top: 16px">
+              <div class="plain-card" style="margin-top: 1rem">
                 <div class="mono-label mb-8">Key takeaway</div>
                 <div
                   style="
-                    font-size: 15px;
+                    font-size: 0.9375rem;
                     color: var(--text-muted);
                     line-height: 1.6;
                   "
@@ -3748,14 +3748,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   FUSegNet integration
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Replace HSV segmentation with pretrained model — compare IoU
                   directly.
                 </div>
@@ -3764,14 +3764,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   DFUTissue validation
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Validate tissue composition output against expert DFUTissue
                   annotations.
                 </div>
@@ -3780,14 +3780,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   Adaptive thresholding
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Add LAB color space and patient-specific calibration for
                   better generalization.
                 </div>
@@ -3796,14 +3796,14 @@
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     color: var(--gold);
-                    margin-bottom: 4px;
+                    margin-bottom: 0.25rem;
                   "
                 >
                   Web deployment
                 </div>
-                <div style="font-size: 15px; color: var(--text-muted)">
+                <div style="font-size: 0.9375rem; color: var(--text-muted)">
                   Interactive dashboard: Next.js frontend + Cloudinary image
                   pipeline.
                 </div>
@@ -3811,29 +3811,29 @@
             </div>
           </div>
           <div class="conclusion-footer">
-            <div style="display: flex; align-items: center; gap: 14px">
+            <div style="display: flex; align-items: center; gap: 0.875rem">
               <img
                 id="spartan-footer"
                 src=""
                 alt="SJSU Spartan"
-                style="height: 44px; opacity: 0.85"
+                style="height: 2.75rem; opacity: 0.85"
               />
               <div>
                 <div
                   style="
                     font-family: &quot;Courier New&quot;, monospace;
-                    font-size: 13px;
+                    font-size: 0.8125rem;
                     color: var(--gold);
                   "
                 >
                   SJSU — BME 133
                 </div>
-                <div style="font-size: 14px; color: var(--text-muted)">
+                <div style="font-size: 0.875rem; color: var(--text-muted)">
                   Rohit Bhogal &middot; Dania Abuirbaleh &middot; Neha Raj
                 </div>
               </div>
             </div>
-            <div style="font-size: 32px; color: var(--gold); font-weight: 400">
+            <div style="font-size: 2rem; color: var(--gold); font-weight: 400">
               Questions?
             </div>
           </div>
